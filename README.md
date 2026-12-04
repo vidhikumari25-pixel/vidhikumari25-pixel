@@ -22,7 +22,7 @@
 
 ## Featured Projects
 
-- [CSE103 Lab — LAB 3](https://github.com/[vidhikumari25-pixel]/cse103-lab-LAB3)
+- [CSE103 Lab — LAB 3](https://github.com/vidhikumari25-pixel/cse103-lab-LAB3)
 
 Git workflows, API interaction, and Markdown documentation
 
@@ -32,6 +32,6 @@ Git workflows, API interaction, and Markdown documentation
 
 ## Connect With Me
 
-- LinkedIn : [(https://www.linkedin.com/in/vidhi-kumari-b16984431)]
+- LinkedIn : (https://www.linkedin.com/in/vidhi-kumari-b16984431)
 
-- Email : [2601730140@krmu.edu.in]
+- Email : 2601730140@krmu.edu.in
