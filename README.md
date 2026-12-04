@@ -1,4 +1,4 @@
-# Hi, I am [Vidhi Kumari]!
+# Hi, I am Vidhi Kumari!
 
 ## About Me
 
